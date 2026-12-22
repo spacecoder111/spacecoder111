@@ -21,3 +21,10 @@ I build scalable backend services with **Java & Spring Boot** and intelligent, e
 - **twiggy-genie** — TypeScript application showcasing modern web engineering *(TypeScript)*
 - **AURA (Adaptive Universal Research Assistant)** — Context-aware document research assistant using RAG, LangChain, LangGraph, ChromaDB, and Tesseract OCR *(Python)*
 - **JobConnect** — Full-stack job portal backend with REST APIs and MySQL *(Java, Spring Boot)*
+
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/akash-kumar-067782291)
+
+---
+
+### GitHub Stats
+![Akash's GitHub Stats](https://github-readme-stats.vercel.app/api?username=spacecoder111&show_icons=true&theme=tokyonight&hide_border=true)
