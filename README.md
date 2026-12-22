@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Akash Kumar 👋
 
-<!--
-**spacecoder111/spacecoder111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech CSE Student | Backend & AI/ML Engineer | Problem Solver**
 
-Here are some ideas to get you started:
+I build scalable backend services with **Java & Spring Boot** and intelligent, end-to-end AI pipelines with **Python, RAG, and LangChain**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building: **auto-sre** (Incident console & Docker stack) and **twiggy-genie**
+- 🧠 Problem Solving: **600+ DSA problems** solved across LeetCode & competitive platforms (**DSAquestions**)
+
+---
+
+### Tech Stack
+- **Languages:** Java, Python, TypeScript, C, SQL
+- **Backend & Cloud:** Spring Boot, Spring MVC, Hibernate/JPA, REST APIs, MySQL, Docker, AWS
+- **AI / ML & Data:** LangChain, LangGraph, RAG, ChromaDB, Tesseract OCR, scikit-learn, XGBoost, LightGBM, TensorFlow/Keras, pandas
+
+---
+
+### Featured Projects
+- **auto-sre** — Automated SRE tooling with an incident console and hardened local Docker stack *(Python, Docker)*
+- **twiggy-genie** — TypeScript application showcasing modern web engineering *(TypeScript)*
+- **AURA (Adaptive Universal Research Assistant)** — Context-aware document research assistant using RAG, LangChain, LangGraph, ChromaDB, and Tesseract OCR *(Python)*
+- **JobConnect** — Full-stack job portal backend with REST APIs and MySQL *(Java, Spring Boot)*
