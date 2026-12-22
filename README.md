@@ -44,7 +44,7 @@ I build scalable backend services with **Java & Spring Boot** and intelligent, e
 - **auto-sre** — Automated SRE tooling with an incident console and hardened local Docker stack *(Python, Docker)*
 - **twiggy-genie** — TypeScript application showcasing modern web engineering *(TypeScript)*
 - **AURA (Adaptive Universal Research Assistant)** — Context-aware document research assistant using RAG, LangChain, LangGraph, ChromaDB, and Tesseract OCR *(Python)*
-- **JobConnect** — Full-stack job portal backend with REST APIs and MySQL *(Java, Spring Boot)*
+
 
 ---
 
